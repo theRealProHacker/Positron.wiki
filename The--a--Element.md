@@ -40,10 +40,12 @@ The <a> Element will get a custom context menu. The content is not determined ye
 For this, a Draggable API needs to be designed first. 
 
 ### `download` or `download = filename`
-The linked document will be downloaded instead of being navigated to. What happens then is not decided yet, but probably the default editor will just open up at the location of the already saved file. Or it could open a save dialogue and suggest the file. 
+The linked document will be downloaded instead of being navigated to. The options of what happens are:
+1. The file is downloaded and the default file explorer will just open up at the location of the already saved file. 
+2. Or it could open a save dialogue and suggest the filename given by the download attribute or derived from the `href`. 
 
 ### `disabled`
 The link is disabled, its default color becomes more of a gray instead of blue, the anchor element generally behaves more like a "normal" element, has no drag, no pointer cursor and has no default click behavior. The context menu is also the default context menu. 
 
-### Maybe `type`
+### Maybe the `type` attribute
 https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a#attr-type
