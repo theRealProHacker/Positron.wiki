@@ -17,6 +17,22 @@ This link will navigate to google.com when it is clicked.
 <a href = "google.com"></a>
 ```
 
+## Default Style
+
+```py
+"a": {
+    "color": "blue",
+    "cursor": "pointer",
+    # "text-decoration": "underline"
+}
+```
+
+```css
+a:visited {
+    color: purple
+}
+```
+
 ## Default Event handlers
 
 `click`: Pushes the `href` attribute onto the `Navigator` if given
