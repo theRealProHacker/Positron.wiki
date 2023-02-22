@@ -1,6 +1,3 @@
-
-# Thoughts
-
 ## How can Positron be fast with Python?
 
 1. Most of the work is done in C: IO, graphics, and calculations
