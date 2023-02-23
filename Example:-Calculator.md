@@ -148,8 +148,6 @@ We have put pretty little effort into making this app; it was pretty easy. Does 
 Try it out yourself. 
 
 
-
-
-
-
 > Spoiler: it works
+
+https://user-images.githubusercontent.com/77074862/220868425-574a36b4-7972-4c0d-afef-970710876854.mp4
