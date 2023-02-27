@@ -10,9 +10,14 @@ The `<input>` element is a garbage pile with all kinds of input types. Where alm
 
 ## Attributes
 
-`type`: The most important attribute from which everything else depends on
+### type
 
-TODO
+An enumerated attribute and the most important attribute from which everything else depends on
+
+#### Values
+
+`text`: Just a regular text input for anything
+`password`: Password inputs look a lot like regular text inputs but the input is veiled, only the number of characters can be seen.
 
 ## Usage
 
@@ -40,6 +45,7 @@ input:focus {
 
 ## Events 
 
+`beforeinput`: Is fired before `input`. Cancellation will cancel any edit.
 `input`: The `input` event is fired after the `<input>` element is edited.
 
 ## Default Event handlers
