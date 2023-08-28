@@ -20,6 +20,18 @@ class Profile(CustomElement):
             <p> friend <p>
             % endfor %
         """
+
+    def style(self):
+        return {
+            "padding": "10px",
+        }
+        # or
+        return """
+            padding: 10px;
+        """
+
+    def on_click(self, event):
+        print("Clicked on profile: {self}")
 ```
 
 In HTML this looks like this
@@ -27,7 +39,7 @@ In HTML this looks like this
 <Profile>
 ```
 
-You setup the attribute like this
+You setup the attributes like this
 ```py
 Custom("Profile").setattrs({
     "name": "Michael",

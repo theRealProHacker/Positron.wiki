@@ -1,7 +1,8 @@
 # Mouse Events
 
 - [`click`](https://w3c.github.io/uievents/#click) and [`auxclick`](https://w3c.github.io/uievents/#auxclick):
-    - target: The Element clicked (bubbles)
+    - bubbles
+    - target: The Element clicked
     - pos: the mouse position on the screen
     - mods: An int mask, which mods are pressed
     - button: invalid: 0, left: 1, middle: 2, right: 3; 4 and 5 are special buttons
@@ -44,10 +45,9 @@
 # Global/Window Events
 
 Only fire on the `<html>` element/the document. So call them by doing `J("html").on(event, callback)`.  
+
 - `online` and `offline` with no attributes
 - `resize`: 
     - `size = (width, height)`
 
-- All other pygame events (except for `WINDOWRESIZED`) lowercased.  
-  The arguments of the event are copied from pygame, so look into the [documentation](https://www.pygame.org/docs/ref/event.html), 
-  where you will find a list of window events with their attributes. 
+- All other pygame events (except for `WINDOWRESIZED`) lowercased. The arguments of the event are copied from pygame, so look into the [documentation](https://www.pygame.org/docs/ref/event.html) where you will find a list of window events with their attributes. 
